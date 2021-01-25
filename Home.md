@@ -36,9 +36,9 @@ Please write down your questions in advance on each session wiki page.
 
 ## Attending the Meetings
 
-Meetings take place every Wednesday at 11 am EST, starting January 27, 2021, going until March 17, 2021. 
+Meetings take place every Wednesday at 11 am EST, starting January 27, 2021, going until March 17, 2021.
 
-Zoom meeting link: <https://zoom.us/j/94703939958>
+You should have received a Zoom link by email when you registered.
 
 ## Discussing the Book During the Week:
 
