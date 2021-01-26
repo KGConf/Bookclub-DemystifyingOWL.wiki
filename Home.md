@@ -24,11 +24,11 @@ Answers will be minuted during the meeting, as best we can.  We may nominate a '
 
 ## Asking questions
 
-Please write down your questions in advance on each session wiki page. 
+Prepare some questions for each session in advance. Use [git issues](https://github.com/KGConf/Bookclub-DemystifyingOWL/issues) to enter them. Assign a chapter label as appropriate.  
 
-* Click on the "edit" button at the top right of the session wiki page.
+* Click on the bright green "New Issue" button at the top right of the page.
 * Write down your question(s).
-* Click on the "save page" button at the bottom right of the wiki page.
+* Click on the "Submit new issue" button at the bottom right of the issue you just entered.
 
 ## Attending the Meetings
 
