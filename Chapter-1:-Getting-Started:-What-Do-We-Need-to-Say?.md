@@ -1,8 +1,8 @@
 ## Session Overview
 0. Administrative items
-   1. How to ask questions using git
+   1. Use of Slack
    2. Use of the Wiki
-   3. Use of Slack
+   3. How to ask questions using git
 1. Introductions
 2. Chapter overview
 3. Questions and Discussion
