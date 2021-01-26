@@ -2,7 +2,7 @@
 0. Administrative items
    1. Use of Slack: for conversations
    2. Use of the Wiki: record keeping for each session .
-   3. How to ask questions using git
+   3. How to ask questions using [git issues](https://github.com/KGConf/Bookclub-DemystifyingOWL/issues)
 1. Introductions
 2. Chapter overview
 3. Questions and Discussion
