@@ -4,7 +4,7 @@
    2. Use of the Wiki: record keeping for each session .
    3. How to ask questions using [git issues](https://github.com/KGConf/Bookclub-DemystifyingOWL/issues)
 1. Introductions
-2. Chapter overview
+2. Book Introduction and Chapter overview
 3. Questions and Discussion
 
 ## Chapter overview (p13)
