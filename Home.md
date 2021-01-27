@@ -26,9 +26,17 @@ Answers will be minuted during the meeting, as best we can.  We may nominate a '
 
 Prepare some questions for each session in advance. Use [git issues](https://github.com/KGConf/Bookclub-DemystifyingOWL/issues) to enter them. Assign a chapter label as appropriate.  
 
+* Click [this link](https://github.com/KGConf/Bookclub-DemystifyingOWL/issues) to enter your question as a git issue.
 * Click on the bright green "New Issue" button at the top right of the page.
-* Write down your question(s).
+* Add a title and enter the content of your question using markdown syntax.
+* Add a chapter label with the appropriate number
+  - Click the gear icon to the right of the labels section on the far right of the page. 
+  - Click the appropriate purple/pink chapter icon; you will see a check mark.
+  - If you make a mistake, click the label again to remove the check mark.
+  - There should be an OK button, but there is not. To lock in your choice, click somewhere else on the web page away from the labels area.   
 * Click on the "Submit new issue" button at the bottom right of the issue you just entered.
+* If you forgot to add a label, you can do so after submitting the issue
+* Create a separate issue for each question.  
 
 ## Attending the Meetings
 
